@@ -9,7 +9,7 @@
 | Product | Avigilon Unity Video (ACC) Server |
 | Affected | 7.14.40.12 (confirmed) |
 | Finder | Clearnet Labs |
-| Status | Coordinated disclosure complete. Vendor case closed without a fix. Ready for publication. |
+| Status | Published 2026-11-24. Coordinated disclosure complete. Vendor case closed without a fix. |
 
 ## Summary
 
@@ -59,6 +59,7 @@ at the network layer and require mutual TLS between nodes.
 - 2026-10-26: Vendor confirmed receipt and forwarded the report to engineering.
 - 2026-11-09: Vendor closed the support case without sharing remediation detail.
 - 2026-11-16: Advisory prepared for publication.
+- 2026-11-24: Advisory published.
 
 ## Credit
 
